@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Ben 10: Omnitrix Strike</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="brand"><div class="brand-mark">10</div><div><b>BEN 10</b><span>OMNITRIX STRIKE</span></div></div>
+    <div class="stats"><div class="hp-wrap"><div class="hp-label"><span>VIDA</span><b id="hpText">100</b></div><div class="bar"><i id="hpBar"></i></div></div><div class="score"><span>PONTOS</span><b id="score">0000</b></div></div>
+  </div>
+
+  <div id="alienMenu">
+    <button class="alien active" data-alien="Fogo"><div class="alien-icon fire">🔥</div><b>FOGO</b><span>1</span></button>
+    <button class="alien" data-alien="Diamante"><div class="alien-icon diamond">◆</div><b>DIAMANTE</b><span>2</span></button>
+    <button class="alien" data-alien="XLR8"><div class="alien-icon xl">⚡</div><b>XLR8</b><span>3</span></button>
+  </div>
+
+  <div id="startScreen" class="overlay">
+    <div class="omnitrix"><div class="watch"><div class="dial"><div class="dial-inner"><div class="hour">10</div></div></div></div></div>
+    <h1>OMNITRIX<br><em>STRIKE</em></h1>
+    <p>Proteja a cidade dos robôs Vilgax!</p>
+    <button id="startBtn" class="primary">INICIAR MISSÃO</button>
+  </div>
+
+  <div id="gameOver" class="overlay hidden">
+    <h1 id="endTitle">MISSÃO<br><em>ENCERRADA</em></h1><p id="endText"></p>
+    <button id="retryBtn" class="primary">TENTAR NOVAMENTE</button>
+  </div>
+
+  <div id="touch"><div id="stick"><i></i></div><button id="attack">⚡</button></div>
+  <script src="game.js"></script>
+</body>
+</html>
